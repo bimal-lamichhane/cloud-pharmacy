@@ -14,7 +14,7 @@ operations, designed for healthcare businesses in Nepal.
 ## Tech Stack
 - **Backend**: Django 5.x + Django REST Framework
 - **Frontend**: React 18 + Tailwind CSS
-- **Database**: PostgreSQL 16
+- **Database**: PostgreSQL 17
 - **Authentication**: JWT (Simple JWT)
 - **Hosting**: VPS (Hetzner/DigitalOcean)
 
